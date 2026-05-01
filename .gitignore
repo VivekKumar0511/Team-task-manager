@@ -6,3 +6,4 @@ server/data/*.db-wal
 server/.env
 client/.env
 npm-debug.log*
+*.log
